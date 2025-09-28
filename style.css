@@ -1,0 +1,27 @@
+
+:root{
+  --primary:#0b2a3b;
+  --accent:#ff6600;
+}
+body{font-family:Inter,Arial,sans-serif;background:#f8fafc}
+.navbar.bg-primary{background:var(--primary)!important}
+.hero-bg{background:linear-gradient(135deg,#0b2a3b,#0e4d64)}
+.card-hover{transition:transform .25s,box-shadow .25s}
+.card-hover:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(11,42,59,0.15)}
+footer.bg-primary{background:var(--primary)!important}
+.animate{animation:fadeInUp .8s ease forwards;opacity:0}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+/* WhatsApp floating button */
+.whatsapp-float{
+  position:fixed;
+  width:60px;height:60px;
+  bottom:20px;right:20px;
+  background:#25d366;color:#fff;
+  border-radius:50px;text-align:center;
+  font-size:32px;z-index:100;
+  display:flex;align-items:center;justify-content:center;
+  animation:vibrate 1.5s infinite;
+}
+@keyframes vibrate{
+  0%{transform:translate(0)}20%{transform:translate(-2px,2px)}40%{transform:translate(-2px,-2px)}60%{transform:translate(2px,2px)}80%{transform:translate(2px,-2px)}100%{transform:translate(0)}
+}
